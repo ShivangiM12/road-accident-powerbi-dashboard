@@ -22,7 +22,7 @@ An interactive **Power BI** analytics dashboard built to explore road accident p
 
 ## Related Project
 
-- **[RAD_CaseStudies](https://github.com/ShivangiM12/RAD_CaseStudies)** — Companion SQL schema and case-study queries for road accident analysis.
+- **[road-accident-sql-analysis](https://github.com/ShivangiM12/road-accident-sql-analysis)** — Companion SQL schema and case-study queries for road accident analysis.
 
 ## Author
 
